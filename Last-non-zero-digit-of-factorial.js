@@ -29,3 +29,9 @@ function lastDigit(n) {
 }
 
 // or
+
+let lastTen = [1, 1, 2, 6, 4, 2, 2, 4, 2, 8]
+function lastDigit(n) {
+    if (n < 10) { return lastTen[n] }
+    return ((n / 10 | 0) & 1 ? 4 : 6) * lastDigit(n / 5 | 0) * lastDigit(n % 10) % 10
+}
