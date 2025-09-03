@@ -14,3 +14,6 @@ Output:
 Note:
   Calculating the whole factorial will timeout.
 */
+
+
+// Solution
