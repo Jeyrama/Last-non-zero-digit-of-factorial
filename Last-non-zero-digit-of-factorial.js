@@ -17,3 +17,13 @@ Note:
 
 
 // Solution
+
+function lastDigit(n) {
+  if (n < 10)
+    return [ 1, 1, 2, 6, 4, 2, 2, 4, 2, 8 ][n];
+  
+  return (6 - 2 * ((n / 10 | 0) % 2)) 
+       * lastDigit(n / 5 | 0) 
+       * lastDigit(n % 10)
+       % 10;
+}
