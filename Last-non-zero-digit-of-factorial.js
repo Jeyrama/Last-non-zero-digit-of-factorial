@@ -27,3 +27,5 @@ function lastDigit(n) {
        * lastDigit(n % 10)
        % 10;
 }
+
+// or
